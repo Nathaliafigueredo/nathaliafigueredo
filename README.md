@@ -13,7 +13,7 @@ I use AI and data to shorten the distance between people and opportunities, espe
 ## Selected work
 
 - **[ATVOS](https://github.com/InteliProjects/2025-2A-T19-IN03-G01)**: logistics forecasting with XGBoost and SHAP, served through FastAPI (open source)
-- **ZAMP**: NLP pipeline for sentiment analysis (LinearSVC, TextCNN, LLM experiments) with an AWS architecture
+- **[ZAMP](https://git.inteli.edu.br/publico/2026-1b/t18/g02)**: NLP pipeline for sentiment analysis (LinearSVC, TextCNN, LLM experiments) with an AWS architecture
 - **LibrAI**: sign recognition with MediaPipe Holistic and an MLP, with a React front end
 - **Sentinel** (research with Wonder DataLabs): open-weight language models as an alternative to frontier models
 
